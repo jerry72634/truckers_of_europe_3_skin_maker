@@ -1,4 +1,4 @@
-# Truckers of Europe 3 - Skin Maker | 歐洲卡車司機 3 皮膚製作器
+# Truckers of Europe 3 - Skin Maker | 歐洲卡車司機3 皮膚製作器
 
 [English](#english) | [繁體中文](#繁體中文)
 
@@ -7,6 +7,11 @@
 ## English
 
 A web-based tool designed to help you quickly create custom truck skins (liveries) tailored to **Truckers of Europe 3** specifications.
+
+Official truck and trailer templates are available here; this project comes from players in the Truckers of Europe 3 Discord community (By the Wanda Software Discord Community):
+
+- https://discord.com/channels/868429581676339211/1380824027333001248
+- https://discord.com/channels/868429581676339211/1181064350115581972
 
 ### Features & Workflow
 
@@ -20,7 +25,12 @@ A web-based tool designed to help you quickly create custom truck skins (liverie
 
 ## 繁體中文
 
-這是一個可以幫助你快速製作符合《歐洲卡車司機 3》（Truckers of Europe 3）規格的皮膚（塗裝）製作工具。
+這是一個可以幫助你快速製作符合《歐洲卡車司機3》（Truckers of Europe 3）規格的皮膚（塗裝）製作工具。
+
+官方提供的卡車和掛車模板放置在這邊，此項目來自歐洲卡車司機3 Discord 社區玩家（By the Wanda Software Discord Community）：
+
+- https://discord.com/channels/868429581676339211/1380824027333001248
+- https://discord.com/channels/868429581676339211/1181064350115581972
 
 ### 功能與操作流程
 
