@@ -10,9 +10,9 @@ A web-based tool designed to help you quickly create custom truck skins (liverie
 
 Official truck and trailer templates are available here; this project comes from players in the Truckers of Europe 3 Discord community (By the Wanda Software Discord Community). If you haven't joined the community yet, join via the invite link first, then open the channel links below to view the templates:
 
-- Invite link: https://discord.gg/6Et5AdbtG
-- https://discord.com/channels/868429581676339211/1380824027333001248
-- https://discord.com/channels/868429581676339211/1181064350115581972
+- [join the Discord community](https://discord.gg/6Et5AdbtG)
+- [truck skin templates](https://discord.com/channels/868429581676339211/1380824027333001248)
+- [trailer skin templates](https://discord.com/channels/868429581676339211/1181064350115581972)
 
 ### Features & Workflow
 
@@ -30,9 +30,9 @@ Official truck and trailer templates are available here; this project comes from
 
 官方提供的卡車和掛車模板放置在這邊，此項目來自歐洲卡車司機3 Discord 社區玩家（By the Wanda Software Discord Community）。還沒加入社區的人，請先點邀請連結加入，再點下面的頻道連結看模板：
 
-- 邀請連結：https://discord.gg/6Et5AdbtG
-- https://discord.com/channels/868429581676339211/1380824027333001248
-- https://discord.com/channels/868429581676339211/1181064350115581972
+- [加入 Discord 社區](https://discord.gg/6Et5AdbtG)
+- [卡車皮膚模板](https://discord.com/channels/868429581676339211/1380824027333001248)
+- [掛車皮膚模板](https://discord.com/channels/868429581676339211/1181064350115581972)
 
 ### 功能與操作流程
 
