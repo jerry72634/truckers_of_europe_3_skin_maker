@@ -1,4 +1,4 @@
-# Truckers of Europe 3 - Skin Maker | 歐洲卡車模擬器 3 皮膚製作器
+# Truckers of Europe 3 - Skin Maker | 歐洲卡車司機 3 皮膚製作器
 
 [English](#english) | [繁體中文](#繁體中文)
 
@@ -20,7 +20,7 @@ A web-based tool designed to help you quickly create custom truck skins (liverie
 
 ## 繁體中文
 
-這是一個可以幫助你快速製作符合《歐洲卡車模擬器 3》（Truckers of Europe 3）規格的皮膚（塗裝）製作工具。
+這是一個可以幫助你快速製作符合《歐洲卡車司機 3》（Truckers of Europe 3）規格的皮膚（塗裝）製作工具。
 
 ### 功能與操作流程
 
